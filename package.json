@@ -1,0 +1,17 @@
+{
+  "name": "cia2_nodejs_sneha",
+  "version": "1.0.0",
+  "description": "",
+  "main": "task1.js",
+  "scripts": {
+    "start": "node countdown.js",
+    "dev": "nodemon countdown.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
